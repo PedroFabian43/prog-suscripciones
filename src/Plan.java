@@ -1,0 +1,3 @@
+public enum Plan {
+    MUSICA_DUO, SERIE_ANIME_PLUS , CLOUD_GAMING_PRO, PASE_TODO_EN_UNO
+}
